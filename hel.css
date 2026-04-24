@@ -1,0 +1,119 @@
+#wtf{
+    position:relative;
+    display: flex;
+    flex-direction: row;
+    margin:0;
+    background-color:#275243;
+    padding:100px;
+}
+
+.wtf{
+    margin-top: 130px;
+}
+
+.wtf p{
+    margin-top: 50px;
+    margin-left: 130px;
+    margin-right: 180px;
+    font-size: 19px;
+    color:#ffffff;
+}
+
+.wtf h1{
+    margin-left: 550px;
+    font-size: 45px;
+    color:#ffffff;
+}
+
+.wtf h3{
+    opacity: 0.6;
+    margin-left: 130px;
+    margin-top: 80px;
+    font-size: 16px;
+    color:#ffffff;
+}
+
+.logo1{
+    margin-bottom: 13px;
+    background-color: white;
+    padding: 10px 5px;
+}
+
+.logo2{margin-bottom: 5px;}
+
+.logo{
+    margin-top: 30px;
+    margin-left: 130px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    align-items: center;
+    margin-right: 600px;
+    width: 500px;
+}
+
+.png {
+    width: 350px;
+    overflow: visible;
+    
+}
+
+.earth {
+    width: 700px;
+    animation: rotate 13s linear infinite;
+}
+@keyframes rotate {
+    from {
+    transform: rotate(0deg);
+    }
+    to {
+    transform: rotate(360deg);
+    }
+}
+
+.choose {
+    background-color: #003329;
+    position: relative;
+    padding-top: 80px;
+}
+
+.why {
+    text-align: center;
+    color: orangered;
+}
+
+.how {
+    text-align: center;
+    color: #ffffff;
+}
+
+.bo {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-items: center;
+    color: #ffffff;
+    padding-bottom: 80px;
+}
+
+#container{
+    display:flex;
+    align-items:center;
+    flex-direction: column;
+    margin-top: 70px;
+}
+
+#buildings {
+    display:flex;
+    align-items:center;
+    flex-direction: column;
+    margin-top: 70px;
+}
+
+#container h2{
+    margin-top: 20px;
+}
+
+#buildings h2 {
+    margin-top: 20px;
+}

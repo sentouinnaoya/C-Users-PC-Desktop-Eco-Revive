@@ -1,0 +1,170 @@
+.grab{
+    background:#275243;
+    height:100vh;
+    position:relative;}
+.container {
+    background-color:#275243;
+    position:relative;
+    max-width: 1080px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.section-header {
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+.section-header h2 {
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+
+.section-header p {
+    color: rgb(255, 255, 255);
+}
+
+.row  {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.contact-info {
+    width: 50%;
+}
+
+.contact-info-item {
+    display: flex;
+    margin-bottom: 30px;
+}
+
+.contact-info-icon {
+    height: 70px;
+    width: 70px;
+    background-color: #fff;
+    text-align: center;
+    border-radius: 50%;
+}
+
+.contact-info-icon i {
+    font-size: 30px;
+    line-height: 70px;
+}
+
+.contact-info-content {
+    margin-left: 20px;
+}
+
+.contact-info-content h4 {
+    color: #40bf40;
+    font-size: 1.4em;
+    margin-bottom: 5px;
+}
+
+.contact-info-content p {
+    color: rgb(255, 255, 255);
+    font-size: 1em;
+}
+
+.contact-form {
+    background-color: #fff;
+    padding: 40px;
+    width: 45%;
+    padding-bottom: 20px;
+    padding-top: 20px;
+}
+
+.contact-form h2 {
+    font-weight: bold;
+    font-size: 2em;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.contact-form .input-box {
+    position: relative;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.contact-form .input-box input,
+.contact-form .input-box textarea{
+    width: 100%;
+    padding: 5px 0;
+    font-size: 16px;
+    margin: 10px 0;
+    border: none;
+    border-bottom: 2px solid #333;
+    outline: none;
+    resize: none;
+}
+
+#email_error {
+    top: 100%;
+    left: 2px;
+    font-size: 14px;
+    font-weight: 400;
+    color: red;
+    transition: top 0.5s;
+}
+
+.contact-form .input-box input[type="submit"]
+{
+    width: 100%;
+    background: #40bf40;
+    color: black;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    font-size: 18px;
+    border: 1px solid #40bf40;
+    transition: 0.5s;
+}
+
+.contact-form .input-box input[type="submit"]:hover{
+    background: #336600;
+    color: white;
+}
+
+.contact-form .input-box input[type="submit"]:active{
+    background-color: #804000;
+    color: white;
+}
+
+.follow {
+    margin-left: 70px;
+    opacity: 0.5;
+    font-size: 14px;
+    margin-top: 15px;
+    color:#ffffff;
+}
+
+.social{
+    align-items: center;
+    justify-content: space-between;
+    display: flex;
+    flex-direction: row;
+    margin-right: 300px;
+    margin-top: 20px;
+    margin-left: 10px;
+}
+
+.credit {
+    font-family: "Open Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+    font-variation-settings: "wdth" 100;
+    color: white;
+    font-size: 14px;
+    margin-top: 180px;
+    margin-left: 8px;
+    opacity: 0.6;
+}
+

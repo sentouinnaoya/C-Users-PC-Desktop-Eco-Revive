@@ -1,0 +1,276 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+.wapper{ 
+    overflow-x:hidden;
+    perspective: 10px;
+    overflow-y: hidden;
+}
+body{
+    display:internal;
+    background-color:#f9f9f9;
+    overflow-x: hidden;
+    height:100vh;
+
+}
+header{
+    position:absolute;
+    top:0;
+    left:0;
+    width: 100%;
+    padding: 30px 100px;
+    display: flex;
+    justify-content: flex-start;
+    align-items:center;
+    z-index:100;
+}
+.mlogo{
+    font-size:1cm;
+    color:#359381;
+    pointer-events: none;
+    margin-right:270px;
+}
+nav a {
+    font-size: 18px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    margin-left: 35px;
+    transition: .3s;
+}
+nav a:hover,
+nav a.active {
+    color: #0ef;
+}
+
+
+.navigation a{
+    text-decoration: none;
+    color:#359381;
+    padding:6px 15px;
+    border-radius:20px;
+    margin: 0 10px;
+    font-weight:600;
+
+}
+.navigation a:hover,
+.navigation a.active{
+    background: #359381;
+    color: #fff;
+}
+
+.parallax{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+#text{
+    position: absolute;
+    font-size: 5cm;
+    color:#fff;
+    text-shadow:2px 2px 4px rgb(0,0,0,.2);
+}
+
+.parallax img {
+    position: absolute;
+    top:0;
+    left:0;
+    width:100%;
+    pointer-events: none;
+}
+
+.sec{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+    width: 100%;
+    background:#003329;
+}
+
+.sec h5{
+    margin-top: 100px;
+    text-transform: uppercase;
+    color: orangered;
+    font-size: 15px;
+}
+
+.sec p{
+    margin-top: 50px;
+    font-weight: 500;
+    width: 60%;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.7;
+    color:white;
+    font-size: 26px;
+}
+
+.slide{ 
+    margin-right:100px;
+    margin-left:100px;
+}
+
+.card-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    margin: 150px auto;
+    padding: 30px;
+    gap: 20px;
+}
+.card-list .card-item1 {
+    background: #F7BC00;
+    padding: 26px;
+    border-radius: 8px;
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.04);
+    list-style: none;
+    cursor: pointer;
+    text-decoration: none;
+    border: 2px solid transparent;
+    transition: border 0.5s ease;
+}
+.card-list .card-item1:hover {
+    border: 2px solid #000;
+}
+.card-list .card-item1 img {
+    width: 100%;
+    aspect-ratio: 16/9;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.card-item1 .arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: rotate(-35deg);
+    height: 40px;
+    width: 40px;
+    color: #000;
+    border: 1px solid #000;
+    border-radius: 50%;
+    margin-top: 40px;
+    transition: 0.2s ease;
+}
+.card-list .card-item1:hover .arrow  {
+    background: #000;
+    color: #fff; 
+}
+
+.card-list .card-item2 {
+    background: #FFAF87;
+    padding: 26px;
+    border-radius: 8px;
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.04);
+    list-style: none;
+    cursor: pointer;
+    text-decoration: none;
+    border: 2px solid transparent;
+    transition: border 0.5s ease;
+}
+.card-list .card-item2:hover {
+    border: 2px solid #000;
+}
+.card-list .card-item2 img {
+    width: 100%;
+    aspect-ratio: 16/9;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.card-item2 .arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: rotate(-35deg);
+    height: 40px;
+    width: 40px;
+    color: #000;
+    border: 1px solid #000;
+    border-radius: 50%;
+    margin-top: 40px;
+    transition: 0.2s ease;
+}
+.card-list .card-item2:hover .arrow  {
+    background: #000;
+    color: #fff; 
+}
+
+.card-list .card-item3 {
+    background: #A4D24F;
+    padding: 26px;
+    border-radius: 8px;
+    box-shadow: 0px 5px 10px rgba(0, 0, 0, 0.04);
+    list-style: none;
+    cursor: pointer;
+    text-decoration: none;
+    border: 2px solid transparent;
+    transition: border 0.5s ease;
+}
+.card-list .card-item3:hover {
+    border: 2px solid #000;
+}
+.card-list .card-item3 img {
+    width: 100%;
+    aspect-ratio: 16/9;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.card-item3 .arrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: rotate(-35deg);
+    height: 40px;
+    width: 40px;
+    color: #000;
+    border: 1px solid #000;
+    border-radius: 50%;
+    margin-top: 40px;
+    transition: 0.2s ease;
+}
+.card-list .card-item3:hover .arrow  {
+    background: #000;
+    color: #fff; 
+}
+
+.card-list span {
+    display: inline-block;
+    background: #F7DFF5;
+    margin-top: 32px;
+    padding: 8px 15px;
+    font-size: 0.75rem;
+    border-radius: 50px;
+    font-weight: 600;
+}
+.card-list .Greenland{
+    background-color: #F7DFF5; 
+    color: #B22485;
+}   
+.card-list .beach {
+    background-color: #d1e8ff;
+    color: #2968a8;
+}
+.card-list .cute {
+    background-color: #d6f8d6; 
+    color: #205c20;
+}
+.card-item h3 {
+    color: #000;
+    font-size: 1.438rem;
+    margin-top: 28px;
+    font-weight: 600;
+}
